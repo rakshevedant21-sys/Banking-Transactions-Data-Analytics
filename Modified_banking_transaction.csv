@@ -1,0 +1,501 @@
+,transaction_id,customer_id,customer_name,age,gender,city,account_type,transaction_type,transaction_amount,transaction_date,account_balance,loan_type,loan_amount,loan_status,age_group
+0,T10001,C1000,Neha Patil,36,Female,Aurangabad,Savings,Deposit,40000,10/7/2025,25790,Education,500000,Active,Adult
+1,T10002,C1001,Amit Joshi,53,Female,Nagpur,Salary,Withdrawal,50000,11/29/2025,186848,Education,500000,Active,Middle-Age
+2,T10003,C1002,Vikas Patil,65,Male,Pune,Current,Transfer,1500,4/21/2025,203145,Home,50000,Active,Senior
+3,T10004,C1003,Neha Deshmukh,59,Male,Thane,Savings,UPI,20000,3/5/2025,244774,Vehicle,50000,Active,Senior
+4,T10005,C1004,Meera Verma,66,Female,Nagpur,Savings,Withdrawal,5000,2/10/2025,227216,Personal,50000,Active,Senior
+5,T10006,C1005,Nikhil Gupta,31,Male,Thane,Current,Withdrawal,40000,5/17/2025,186977,Not_Applicable,0,No Loan,Young Adult
+6,T10007,C1006,Sneha Pawar,31,Male,Nagpur,Current,Transfer,40000,12/19/2025,149001,Personal,250000,Closed,Young Adult
+7,T10008,C1007,Priya Joshi,41,Male,Nashik,Current,Deposit,2500,10/18/2025,232734,Home,100000,Closed,Adult
+8,T10009,C1008,Sahil Gupta,30,Male,Navi Mumbai,Savings,Withdrawal,50000,10/15/2025,144289,Home,1000000,Active,Young Adult
+9,T10010,C1009,Sahil Deshmukh,29,Male,Nagpur,Savings,Deposit,1000,3/20/2025,167481,Personal,500000,Active,Young Adult
+10,T10011,C1010,Sahil Kulkarni,54,Male,Navi Mumbai,Salary,Deposit,40000,2/28/2025,181706,Education,250000,Closed,Middle-Age
+11,T10012,C1011,Karan Sharma,48,Female,Aurangabad,Current,Deposit,50000,5/15/2025,134225,Personal,1000000,Overdue,Middle-Age
+12,T10013,C1012,Anjali Gupta,30,Male,Nagpur,Savings,Deposit,25000,6/15/2025,131085,Not_Applicable,0,No Loan,Young Adult
+13,T10014,C1013,Neha Deshmukh,36,Female,Aurangabad,Savings,Deposit,1000,9/6/2025,216915,Not_Applicable,0,No Loan,Adult
+14,T10015,C1014,Rohan Shah,56,Female,Navi Mumbai,Current,UPI,2500,10/4/2025,200988,Personal,250000,Active,Middle-Age
+15,T10016,C1015,Meera Jadhav,28,Female,Navi Mumbai,Savings,Deposit,7500,1/11/2025,157221,Education,100000,Active,Young Adult
+16,T10017,C1016,Rahul Sharma,35,Female,Nashik,Savings,Transfer,1000,9/21/2025,65391,Home,500000,Active,Adult
+17,T10018,C1017,Rohan Kadam,36,Male,Navi Mumbai,Current,Withdrawal,1000,2/19/2025,175748,Vehicle,250000,Active,Adult
+18,T10019,C1018,Nikhil Kadam,64,Female,Nashik,Savings,UPI,50000,6/23/2025,212870,Not_Applicable,0,No Loan,Senior
+19,T10020,C1019,Pooja Joshi,55,Male,Nagpur,Savings,UPI,1500,5/23/2025,124275,Personal,50000,Active,Middle-Age
+20,T10021,C1020,Neha Patil,26,Female,Nashik,Savings,UPI,15000,9/4/2025,59032,Vehicle,50000,Active,Young Adult
+21,T10022,C1021,Rahul Kulkarni,50,Male,Aurangabad,Current,UPI,1500,4/8/2025,80780,Personal,50000,Active,Middle-Age
+22,T10023,C1022,Priya Kadam,24,Female,Thane,Salary,UPI,20000,9/29/2025,44270,Not_Applicable,0,No Loan,Young Adult
+23,T10024,C1023,Amit Shah,59,Female,Mumbai,Salary,Withdrawal,10000,3/3/2025,249833,Education,100000,Active,Senior
+24,T10025,C1024,Priya Verma,47,Male,Mumbai,Current,Withdrawal,40000,6/10/2025,65570,Home,500000,Active,Middle-Age
+25,T10026,C1025,Anjali Jadhav,25,Female,Thane,Current,Deposit,1000,10/3/2025,58877,Education,250000,Active,Young Adult
+26,T10027,C1026,Meera Sharma,44,Male,Nagpur,Savings,UPI,20000,12/27/2025,82303,Education,1000000,Active,Adult
+27,T10028,C1027,Anjali Gupta,29,Male,Mumbai,Savings,Deposit,50000,10/11/2025,43749,Home,250000,Active,Young Adult
+28,T10029,C1028,Karan Joshi,53,Male,Aurangabad,Current,Deposit,1000,11/21/2025,114037,Home,50000,Active,Middle-Age
+29,T10030,C1029,Rohan Gupta,31,Male,Aurangabad,Salary,UPI,20000,1/5/2025,32327,Not_Applicable,0,No Loan,Young Adult
+30,T10031,C1030,Rohan Pawar,44,Female,Nashik,Current,Withdrawal,500,6/7/2025,98591,Not_Applicable,0,No Loan,Adult
+31,T10032,C1031,Meera Joshi,63,Female,Nagpur,Current,UPI,25000,3/21/2025,245683,Personal,100000,Overdue,Senior
+32,T10033,C1032,Sneha Kulkarni,32,Male,Nashik,Current,Withdrawal,5000,3/23/2025,209405,Not_Applicable,0,No Loan,Young Adult
+33,T10034,C1033,Sahil Patil,35,Female,Navi Mumbai,Current,Transfer,5000,4/27/2025,61438,Not_Applicable,0,No Loan,Adult
+34,T10035,C1034,Akash Kulkarni,38,Female,Thane,Current,Transfer,40000,9/18/2025,107773,Education,250000,Overdue,Adult
+35,T10036,C1035,Neha More,58,Male,Pune,Savings,Deposit,25000,8/11/2025,93619,Home,500000,Active,Senior
+36,T10037,C1036,Neha Kulkarni,37,Female,Nagpur,Salary,UPI,500,9/24/2025,245633,Education,100000,Active,Adult
+37,T10038,C1037,Amit Gupta,60,Male,Thane,Salary,Deposit,50000,6/3/2025,135939,Home,500000,Active,Senior
+38,T10039,C1038,Anjali Pawar,33,Male,Pune,Salary,UPI,40000,3/31/2025,164353,Education,250000,Active,Young Adult
+39,T10040,C1039,Rahul More,34,Male,Aurangabad,Salary,Transfer,15000,8/15/2025,118909,Personal,1000000,Active,Adult
+40,T10041,C1040,Sneha Gupta,39,Male,Mumbai,Savings,Withdrawal,40000,6/8/2025,61888,Personal,100000,Active,Adult
+41,T10042,C1041,Pooja Jadhav,50,Male,Mumbai,Salary,Withdrawal,50000,12/23/2025,103657,Vehicle,500000,Active,Middle-Age
+42,T10043,C1042,Rahul Sharma,35,Female,Kolhapur,Salary,UPI,500,10/13/2025,68325,Not_Applicable,0,No Loan,Adult
+43,T10044,C1043,Nikhil Shah,63,Male,Navi Mumbai,Current,UPI,20000,8/17/2025,238197,Personal,500000,Active,Senior
+44,T10045,C1044,Pooja Gupta,54,Male,Aurangabad,Salary,Withdrawal,5000,8/14/2025,23311,Home,100000,Active,Middle-Age
+45,T10046,C1045,Karan Pawar,29,Female,Mumbai,Savings,UPI,50000,3/20/2025,188183,Personal,50000,Active,Young Adult
+46,T10047,C1046,Karan Pawar,47,Female,Navi Mumbai,Savings,UPI,10000,10/27/2025,185327,Not_Applicable,0,No Loan,Middle-Age
+47,T10048,C1047,Sahil Jadhav,43,Male,Nashik,Current,UPI,20000,10/7/2025,212680,Education,100000,Active,Adult
+48,T10049,C1048,Vikas Kulkarni,22,Male,Navi Mumbai,Current,UPI,50000,3/26/2025,223333,Vehicle,100000,Overdue,Young Adult
+49,T10050,C1049,Rahul Kulkarni,26,Male,Nashik,Savings,UPI,1500,1/26/2025,71198,Vehicle,250000,Active,Young Adult
+50,T10051,C1050,Karan Deshmukh,38,Male,Kolhapur,Current,Deposit,15000,1/10/2025,199352,Education,50000,Overdue,Adult
+51,T10052,C1051,Meera Joshi,62,Female,Mumbai,Savings,Withdrawal,2500,1/11/2025,165879,Personal,100000,Active,Senior
+52,T10053,C1052,Neha Verma,50,Male,Nagpur,Current,Withdrawal,25000,11/7/2025,199064,Not_Applicable,0,No Loan,Middle-Age
+53,T10054,C1053,Sneha More,58,Female,Mumbai,Current,UPI,10000,4/12/2025,22922,Education,100000,Active,Senior
+54,T10055,C1054,Anjali Gupta,57,Female,Mumbai,Current,UPI,40000,7/9/2025,21076,Education,250000,Active,Middle-Age
+55,T10056,C1055,Kavita Jadhav,48,Male,Mumbai,Salary,UPI,50000,3/20/2025,117160,Personal,1000000,Overdue,Middle-Age
+56,T10057,C1056,Vikas Verma,50,Male,Navi Mumbai,Salary,Transfer,7500,5/6/2025,220771,Not_Applicable,0,No Loan,Middle-Age
+57,T10058,C1057,Vikas Jadhav,50,Male,Nagpur,Current,Deposit,15000,6/16/2025,50668,Vehicle,100000,Active,Middle-Age
+58,T10059,C1058,Vikas Deshmukh,59,Male,Aurangabad,Salary,Deposit,20000,4/8/2025,25442,Personal,500000,Active,Senior
+59,T10060,C1059,Pooja Kadam,62,Male,Navi Mumbai,Current,Deposit,1000,5/31/2025,61090,Vehicle,100000,Active,Senior
+60,T10061,C1060,Meera Jadhav,48,Male,Thane,Current,UPI,5000,6/6/2025,68903,Personal,50000,Closed,Middle-Age
+61,T10062,C1061,Karan Sharma,33,Female,Pune,Salary,UPI,5000,10/29/2025,202283,Education,1000000,Active,Young Adult
+62,T10063,C1062,Neha Joshi,35,Male,Aurangabad,Savings,Transfer,500,12/29/2025,143020,Personal,250000,Active,Adult
+63,T10064,C1063,Priya Pawar,65,Female,Aurangabad,Salary,UPI,1000,1/7/2025,153487,Home,500000,Active,Senior
+64,T10065,C1064,Karan Shah,37,Male,Nashik,Savings,Deposit,10000,9/9/2025,22420,Education,50000,Active,Adult
+65,T10066,C1065,Anjali Sharma,28,Male,Nagpur,Salary,Withdrawal,20000,7/14/2025,121099,Vehicle,250000,Closed,Young Adult
+66,T10067,C1066,Kavita More,60,Female,Nashik,Savings,Withdrawal,5000,12/5/2025,24282,Personal,100000,Active,Senior
+67,T10068,C1067,Amit Shah,47,Male,Nashik,Salary,UPI,5000,1/17/2025,63680,Home,250000,Closed,Middle-Age
+68,T10069,C1068,Nikhil Sharma,37,Female,Nagpur,Current,Deposit,20000,4/26/2025,172773,Personal,250000,Closed,Adult
+69,T10070,C1069,Amit Patil,40,Male,Pune,Current,Deposit,15000,12/19/2025,82715,Vehicle,250000,Active,Adult
+70,T10071,C1070,Isha Jadhav,59,Female,Mumbai,Current,Transfer,25000,5/9/2025,9780,Not_Applicable,0,No Loan,Senior
+71,T10072,C1071,Pooja Gupta,64,Male,Nashik,Salary,Deposit,1500,8/29/2025,139043,Vehicle,250000,Active,Senior
+72,T10073,C1072,Kavita Gupta,26,Male,Navi Mumbai,Current,UPI,7500,6/14/2025,178671,Not_Applicable,0,No Loan,Young Adult
+73,T10074,C1073,Sneha Deshmukh,65,Male,Kolhapur,Current,UPI,20000,1/19/2025,122229,Not_Applicable,0,No Loan,Senior
+74,T10075,C1074,Karan More,28,Male,Thane,Salary,Deposit,40000,10/5/2025,124104,Vehicle,50000,Active,Young Adult
+75,T10076,C1075,Meera Verma,61,Male,Navi Mumbai,Savings,Withdrawal,5000,10/9/2025,37344,Home,500000,Closed,Senior
+76,T10077,C1076,Isha Sharma,61,Female,Nashik,Salary,Withdrawal,5000,10/10/2025,6584,Education,500000,Active,Senior
+77,T10078,C1077,Neha Jadhav,62,Female,Mumbai,Current,Transfer,20000,12/28/2025,74676,Vehicle,500000,Overdue,Senior
+78,T10079,C1078,Pooja Jadhav,45,Female,Pune,Salary,Withdrawal,1000,5/22/2025,205552,Vehicle,250000,Overdue,Adult
+79,T10080,C1079,Vikas Patil,67,Male,Aurangabad,Salary,UPI,1500,8/17/2025,144185,Vehicle,250000,Active,Senior
+80,T10081,C1080,Sahil Jadhav,33,Female,Thane,Salary,UPI,2500,7/30/2025,14441,Home,500000,Closed,Young Adult
+81,T10082,C1081,Sahil Kulkarni,52,Female,Pune,Savings,Transfer,1000,8/14/2025,29138,Education,500000,Active,Middle-Age
+82,T10083,C1082,Rohan Kulkarni,25,Male,Pune,Current,Transfer,25000,12/21/2025,107197,Not_Applicable,0,No Loan,Young Adult
+83,T10084,C1083,Karan Gupta,41,Male,Kolhapur,Salary,Deposit,25000,2/5/2025,64543,Home,100000,Closed,Adult
+84,T10085,C1084,Kavita Sharma,49,Female,Mumbai,Salary,Transfer,500,1/24/2025,88032,Not_Applicable,0,No Loan,Middle-Age
+85,T10086,C1085,Anjali Deshmukh,48,Female,Thane,Savings,UPI,25000,12/16/2025,210754,Personal,100000,Active,Middle-Age
+86,T10087,C1086,Sahil Verma,52,Female,Nagpur,Savings,UPI,40000,5/11/2025,123473,Home,50000,Closed,Middle-Age
+87,T10088,C1087,Nikhil More,25,Male,Pune,Current,Transfer,40000,8/6/2025,183961,Home,500000,Closed,Young Adult
+88,T10089,C1088,Akash Kulkarni,27,Female,Navi Mumbai,Current,Transfer,25000,6/1/2025,186311,Home,50000,Overdue,Young Adult
+89,T10090,C1089,Sahil More,57,Female,Nashik,Salary,UPI,5000,4/28/2025,162138,Home,100000,Active,Middle-Age
+90,T10091,C1090,Vikas Gupta,61,Female,Pune,Salary,Deposit,5000,8/14/2025,11746,Education,250000,Closed,Senior
+91,T10092,C1091,Amit More,68,Male,Thane,Savings,Withdrawal,1500,10/4/2025,232758,Home,1000000,Active,Senior
+92,T10093,C1092,Vikas Shah,51,Male,Aurangabad,Salary,Transfer,1000,8/28/2025,22739,Personal,100000,Closed,Middle-Age
+93,T10094,C1093,Sahil Pawar,26,Male,Thane,Savings,Transfer,20000,3/5/2025,122219,Home,250000,Active,Young Adult
+94,T10095,C1094,Meera Sharma,51,Female,Nagpur,Salary,Transfer,25000,4/24/2025,172778,Not_Applicable,0,No Loan,Middle-Age
+95,T10096,C1095,Nikhil Kadam,62,Male,Aurangabad,Savings,Withdrawal,500,1/20/2025,82787,Vehicle,50000,Active,Senior
+96,T10097,C1096,Rohan Kulkarni,44,Male,Navi Mumbai,Salary,Withdrawal,10000,12/2/2025,28957,Vehicle,1000000,Active,Adult
+97,T10098,C1097,Vikas Patil,34,Male,Thane,Current,Withdrawal,7500,2/20/2025,182746,Home,1000000,Overdue,Adult
+98,T10099,C1098,Meera Patil,38,Female,Kolhapur,Savings,UPI,1000,12/6/2025,58602,Education,50000,Active,Adult
+99,T10100,C1099,Karan Joshi,57,Female,Pune,Savings,Withdrawal,25000,4/21/2025,216136,Personal,250000,Closed,Middle-Age
+100,T10101,C1100,Rahul More,29,Male,Pune,Savings,Deposit,40000,1/14/2025,37551,Not_Applicable,0,No Loan,Young Adult
+101,T10102,C1101,Meera Joshi,22,Female,Thane,Current,Deposit,1500,8/4/2025,140910,Not_Applicable,0,No Loan,Young Adult
+102,T10103,C1102,Amit Jadhav,44,Female,Navi Mumbai,Current,Withdrawal,25000,1/23/2025,193642,Education,250000,Active,Adult
+103,T10104,C1103,Rahul Patil,46,Male,Navi Mumbai,Salary,Deposit,15000,12/31/2025,241472,Vehicle,50000,Closed,Middle-Age
+104,T10105,C1104,Karan Verma,25,Female,Pune,Current,Transfer,10000,11/2/2025,142082,Home,500000,Active,Young Adult
+105,T10106,C1105,Kavita Sharma,62,Female,Mumbai,Current,UPI,2500,7/31/2025,91848,Vehicle,500000,Active,Senior
+106,T10107,C1106,Neha Deshmukh,41,Male,Kolhapur,Current,Withdrawal,40000,8/31/2025,20598,Not_Applicable,0,No Loan,Adult
+107,T10108,C1107,Amit Sharma,27,Male,Kolhapur,Savings,Deposit,25000,10/15/2025,150241,Home,50000,Active,Young Adult
+108,T10109,C1108,Kavita Kadam,39,Male,Nashik,Current,Deposit,25000,9/17/2025,58768,Personal,500000,Active,Adult
+109,T10110,C1109,Neha Deshmukh,28,Male,Thane,Salary,Withdrawal,10000,10/15/2025,204177,Education,1000000,Closed,Young Adult
+110,T10111,C1110,Rahul Verma,22,Female,Aurangabad,Current,Transfer,7500,6/29/2025,4600,Personal,100000,Active,Young Adult
+111,T10112,C1111,Sahil Sharma,68,Female,Pune,Savings,Withdrawal,10000,8/3/2025,121920,Home,100000,Active,Senior
+112,T10113,C1112,Karan Verma,24,Female,Mumbai,Savings,Deposit,40000,2/11/2025,74330,Vehicle,500000,Active,Young Adult
+113,T10114,C1113,Nikhil Kulkarni,34,Female,Aurangabad,Current,UPI,1000,5/26/2025,180790,Education,500000,Active,Adult
+114,T10115,C1114,Anjali Patil,46,Female,Nagpur,Savings,Withdrawal,5000,4/19/2025,204156,Personal,250000,Active,Middle-Age
+115,T10116,C1115,Neha Patil,68,Male,Navi Mumbai,Savings,Withdrawal,10000,9/30/2025,187463,Personal,1000000,Active,Senior
+116,T10117,C1116,Meera Sharma,68,Female,Kolhapur,Current,Deposit,15000,2/9/2025,228996,Home,1000000,Active,Senior
+117,T10118,C1117,Sahil Kadam,39,Female,Kolhapur,Current,Deposit,7500,3/29/2025,213061,Education,500000,Closed,Adult
+118,T10119,C1118,Meera Sharma,27,Female,Kolhapur,Current,UPI,20000,2/10/2025,106747,Home,250000,Active,Young Adult
+119,T10120,C1119,Sneha Sharma,54,Female,Mumbai,Current,Transfer,50000,11/27/2025,216657,Personal,100000,Active,Middle-Age
+120,T10121,C1120,Vikas Joshi,59,Female,Pune,Salary,Deposit,1500,11/18/2025,132529,Vehicle,1000000,Closed,Senior
+121,T10122,C1121,Nikhil Gupta,61,Male,Thane,Savings,UPI,1000,8/29/2025,118922,Home,250000,Active,Senior
+122,T10123,C1122,Meera Pawar,40,Male,Mumbai,Current,Deposit,500,7/8/2025,221024,Home,50000,Active,Adult
+123,T10124,C1123,Amit Verma,50,Female,Kolhapur,Current,Withdrawal,7500,11/6/2025,127683,Education,100000,Overdue,Middle-Age
+124,T10125,C1124,Nikhil Sharma,66,Female,Thane,Salary,Withdrawal,500,5/7/2025,188498,Vehicle,500000,Active,Senior
+125,T10126,C1125,Sneha Deshmukh,39,Male,Thane,Current,Transfer,40000,11/3/2025,16727,Home,50000,Active,Adult
+126,T10127,C1126,Sahil More,67,Female,Aurangabad,Current,Deposit,25000,12/6/2025,40074,Home,250000,Overdue,Senior
+127,T10128,C1127,Sahil Shah,40,Male,Mumbai,Salary,Transfer,1500,12/10/2025,187242,Education,50000,Active,Adult
+128,T10129,C1128,Kavita Pawar,22,Male,Thane,Current,Withdrawal,2500,6/24/2025,203843,Vehicle,100000,Active,Young Adult
+129,T10130,C1129,Rohan Shah,39,Female,Mumbai,Salary,Deposit,40000,6/22/2025,232741,Education,100000,Active,Adult
+130,T10131,C1130,Rohan Shah,65,Female,Pune,Salary,UPI,500,7/30/2025,98498,Personal,500000,Active,Senior
+131,T10132,C1131,Nikhil Joshi,40,Male,Nagpur,Savings,Transfer,40000,10/20/2025,118499,Vehicle,250000,Closed,Adult
+132,T10133,C1132,Kavita Shah,59,Female,Nagpur,Current,Deposit,40000,9/4/2025,232144,Home,1000000,Overdue,Senior
+133,T10134,C1133,Neha More,31,Male,Mumbai,Current,Withdrawal,10000,2/16/2025,241683,Personal,500000,Closed,Young Adult
+134,T10135,C1134,Rahul Kulkarni,46,Male,Nashik,Savings,UPI,1000,7/11/2025,61861,Not_Applicable,0,No Loan,Middle-Age
+135,T10136,C1135,Karan Sharma,30,Female,Thane,Savings,Transfer,15000,12/23/2025,220870,Personal,500000,Active,Young Adult
+136,T10137,C1136,Rahul Sharma,37,Female,Nashik,Savings,UPI,1000,5/28/2025,65295,Home,50000,Active,Adult
+137,T10138,C1137,Kavita Gupta,25,Female,Navi Mumbai,Current,Deposit,40000,9/21/2025,153745,Personal,100000,Active,Young Adult
+138,T10139,C1138,Rahul Verma,36,Male,Thane,Savings,Deposit,20000,7/4/2025,20741,Education,1000000,Active,Adult
+139,T10140,C1139,Rahul Kulkarni,23,Male,Navi Mumbai,Current,Transfer,50000,1/9/2025,96610,Not_Applicable,0,No Loan,Young Adult
+140,T10141,C1140,Meera Joshi,58,Male,Mumbai,Savings,Deposit,7500,10/7/2025,91748,Personal,500000,Overdue,Senior
+141,T10142,C1141,Isha Gupta,29,Female,Pune,Salary,UPI,500,5/31/2025,55845,Not_Applicable,0,No Loan,Young Adult
+142,T10143,C1142,Akash Patil,40,Male,Thane,Salary,UPI,5000,1/19/2025,200470,Personal,250000,Active,Adult
+143,T10144,C1143,Priya Gupta,38,Female,Thane,Current,UPI,10000,8/14/2025,237523,Vehicle,250000,Overdue,Adult
+144,T10145,C1144,Isha Kadam,44,Male,Navi Mumbai,Savings,UPI,1000,8/9/2025,160929,Personal,1000000,Active,Adult
+145,T10146,C1145,Neha Sharma,63,Male,Thane,Current,UPI,25000,8/7/2025,46684,Vehicle,250000,Active,Senior
+146,T10147,C1146,Meera Verma,38,Female,Kolhapur,Savings,UPI,7500,9/20/2025,213002,Personal,50000,Active,Adult
+147,T10148,C1147,Nikhil Patil,25,Female,Pune,Salary,Transfer,7500,7/16/2025,151699,Not_Applicable,0,No Loan,Young Adult
+148,T10149,C1148,Rohan Gupta,44,Male,Navi Mumbai,Current,Deposit,25000,3/12/2025,141794,Home,500000,Active,Adult
+149,T10150,C1149,Vikas Joshi,22,Female,Mumbai,Current,UPI,20000,3/2/2025,71623,Home,500000,Active,Young Adult
+150,T10151,C1150,Anjali Kadam,33,Female,Navi Mumbai,Savings,Deposit,15000,3/30/2025,238583,Vehicle,50000,Closed,Young Adult
+151,T10152,C1151,Karan Gupta,66,Female,Thane,Salary,Transfer,5000,3/22/2025,189596,Personal,250000,Active,Senior
+152,T10153,C1152,Neha Joshi,36,Male,Pune,Savings,Transfer,20000,10/21/2025,99707,Vehicle,1000000,Active,Adult
+153,T10154,C1153,Amit Sharma,46,Male,Aurangabad,Salary,UPI,10000,10/22/2025,22333,Personal,250000,Active,Middle-Age
+154,T10155,C1154,Nikhil Jadhav,29,Female,Thane,Savings,UPI,20000,1/29/2025,220944,Not_Applicable,0,No Loan,Young Adult
+155,T10156,C1155,Rohan More,31,Male,Pune,Salary,Withdrawal,7500,9/23/2025,237599,Home,50000,Active,Young Adult
+156,T10157,C1156,Vikas Shah,60,Female,Aurangabad,Salary,Withdrawal,25000,10/25/2025,43421,Personal,1000000,Closed,Senior
+157,T10158,C1157,Karan Verma,22,Female,Nashik,Savings,Transfer,40000,4/18/2025,204053,Education,500000,Active,Young Adult
+158,T10159,C1158,Rahul Jadhav,62,Male,Aurangabad,Current,Withdrawal,40000,7/27/2025,80970,Vehicle,50000,Closed,Senior
+159,T10160,C1159,Sneha Jadhav,51,Male,Kolhapur,Savings,Transfer,25000,3/15/2025,84941,Home,250000,Overdue,Middle-Age
+160,T10161,C1160,Rohan Deshmukh,41,Female,Mumbai,Current,Deposit,5000,8/19/2025,67990,Personal,50000,Active,Adult
+161,T10162,C1161,Sahil Verma,36,Female,Kolhapur,Current,Transfer,2500,3/23/2025,133617,Education,500000,Active,Adult
+162,T10163,C1162,Anjali Jadhav,26,Male,Nashik,Salary,UPI,2500,4/21/2025,155920,Home,50000,Active,Young Adult
+163,T10164,C1163,Isha Verma,39,Female,Navi Mumbai,Savings,UPI,1500,5/16/2025,193711,Home,500000,Active,Adult
+164,T10165,C1164,Sahil Patil,44,Male,Nagpur,Savings,UPI,20000,8/19/2025,203383,Education,250000,Closed,Adult
+165,T10166,C1165,Neha Shah,46,Male,Mumbai,Current,Transfer,1500,4/12/2025,160932,Education,500000,Active,Middle-Age
+166,T10167,C1166,Priya Patil,66,Male,Pune,Current,UPI,1500,11/7/2025,237129,Education,100000,Active,Senior
+167,T10168,C1167,Karan Shah,60,Male,Kolhapur,Salary,Transfer,20000,9/18/2025,142549,Vehicle,1000000,Active,Senior
+168,T10169,C1168,Rahul Deshmukh,64,Female,Thane,Current,Transfer,50000,12/19/2025,167956,Not_Applicable,0,No Loan,Senior
+169,T10170,C1169,Isha More,67,Female,Nagpur,Salary,UPI,1500,9/26/2025,167895,Education,500000,Active,Senior
+170,T10171,C1170,Pooja Patil,33,Female,Mumbai,Current,Transfer,10000,3/19/2025,111255,Personal,500000,Active,Young Adult
+171,T10172,C1171,Isha Kadam,66,Female,Nashik,Salary,Withdrawal,20000,6/16/2025,176598,Vehicle,1000000,Active,Senior
+172,T10173,C1172,Sneha Jadhav,55,Male,Thane,Salary,Transfer,25000,9/5/2025,53400,Personal,250000,Active,Middle-Age
+173,T10174,C1173,Pooja More,66,Female,Aurangabad,Salary,UPI,7500,9/3/2025,94436,Education,250000,Active,Senior
+174,T10175,C1174,Sahil Kulkarni,30,Male,Thane,Savings,Transfer,50000,2/10/2025,93797,Vehicle,250000,Closed,Young Adult
+175,T10176,C1175,Akash Joshi,56,Male,Aurangabad,Savings,Deposit,25000,10/28/2025,65726,Personal,50000,Closed,Middle-Age
+176,T10177,C1176,Pooja Gupta,24,Female,Nagpur,Current,Transfer,50000,8/30/2025,29357,Personal,50000,Overdue,Young Adult
+177,T10178,C1177,Sneha Kulkarni,51,Female,Navi Mumbai,Current,Transfer,5000,11/27/2025,18509,Not_Applicable,0,No Loan,Middle-Age
+178,T10179,C1178,Pooja Pawar,32,Male,Nashik,Savings,Deposit,10000,9/11/2025,51840,Home,50000,Active,Young Adult
+179,T10180,C1179,Neha Deshmukh,50,Male,Aurangabad,Savings,UPI,5000,4/9/2025,215025,Not_Applicable,0,No Loan,Middle-Age
+180,T10181,C1000,Karan Shah,62,Male,Navi Mumbai,Salary,Withdrawal,500,6/22/2025,210294,Home,1000000,Closed,Senior
+181,T10182,C1001,Akash Shah,48,Male,Kolhapur,Savings,UPI,40000,2/18/2025,51439,Personal,500000,Active,Middle-Age
+182,T10183,C1002,Pooja Patil,45,Female,Aurangabad,Current,Transfer,7500,6/4/2025,155688,Education,50000,Active,Adult
+183,T10184,C1003,Meera Kadam,24,Female,Nagpur,Current,Transfer,1500,7/27/2025,182850,Education,250000,Closed,Young Adult
+184,T10185,C1004,Anjali Deshmukh,35,Female,Nagpur,Current,Withdrawal,15000,11/7/2025,100943,Vehicle,1000000,Overdue,Adult
+185,T10186,C1005,Akash Joshi,54,Male,Mumbai,Salary,Transfer,1000,10/16/2025,32414,Not_Applicable,0,No Loan,Middle-Age
+186,T10187,C1006,Akash Verma,31,Male,Pune,Salary,UPI,1000,12/15/2025,56844,Education,500000,Active,Young Adult
+187,T10188,C1007,Nikhil Patil,29,Male,Navi Mumbai,Current,Deposit,20000,8/25/2025,179362,Home,50000,Active,Young Adult
+188,T10189,C1008,Rahul Kadam,58,Female,Nagpur,Savings,UPI,7500,12/25/2025,19714,Education,50000,Overdue,Senior
+189,T10190,C1009,Amit Jadhav,39,Male,Nashik,Savings,Withdrawal,40000,11/27/2025,113195,Home,500000,Active,Adult
+190,T10191,C1010,Sahil Kulkarni,64,Female,Mumbai,Salary,Transfer,1000,4/2/2025,143839,Vehicle,1000000,Active,Senior
+191,T10192,C1011,Pooja Patil,40,Male,Nashik,Salary,UPI,20000,7/14/2025,218838,Personal,100000,Active,Adult
+192,T10193,C1012,Rohan More,67,Female,Nagpur,Savings,UPI,25000,1/9/2025,66089,Personal,50000,Active,Senior
+193,T10194,C1013,Priya Jadhav,36,Female,Nashik,Current,UPI,2500,10/4/2025,59955,Not_Applicable,0,No Loan,Adult
+194,T10195,C1014,Rohan Pawar,35,Male,Aurangabad,Salary,Transfer,2500,6/4/2025,232705,Personal,1000000,Active,Adult
+195,T10196,C1015,Anjali More,56,Female,Nashik,Salary,UPI,20000,9/11/2025,15290,Home,500000,Closed,Middle-Age
+196,T10197,C1016,Karan Kadam,47,Female,Kolhapur,Current,UPI,1500,10/3/2025,127130,Personal,100000,Active,Middle-Age
+197,T10198,C1017,Rohan Jadhav,56,Male,Nashik,Current,Withdrawal,10000,5/5/2025,69845,Personal,250000,Active,Middle-Age
+198,T10199,C1018,Nikhil Deshmukh,55,Female,Mumbai,Savings,Transfer,10000,12/11/2025,161589,Education,50000,Closed,Middle-Age
+199,T10200,C1019,Akash Verma,51,Female,Nagpur,Current,Transfer,500,4/19/2025,248670,Personal,50000,Closed,Middle-Age
+200,T10201,C1020,Isha Joshi,46,Female,Nagpur,Salary,Transfer,5000,7/14/2025,125224,Education,250000,Active,Middle-Age
+201,T10202,C1021,Meera Pawar,50,Female,Navi Mumbai,Salary,UPI,7500,4/15/2025,100178,Home,500000,Active,Middle-Age
+202,T10203,C1022,Pooja Kadam,22,Male,Pune,Salary,UPI,5000,3/20/2025,54430,Home,100000,Active,Young Adult
+203,T10204,C1023,Pooja Jadhav,37,Male,Thane,Salary,UPI,15000,3/28/2025,195091,Home,100000,Active,Adult
+204,T10205,C1024,Isha Shah,54,Female,Nashik,Savings,Deposit,500,7/31/2025,39042,Personal,50000,Closed,Middle-Age
+205,T10206,C1025,Rahul Joshi,44,Female,Navi Mumbai,Salary,UPI,40000,9/7/2025,7123,Not_Applicable,0,No Loan,Adult
+206,T10207,C1026,Kavita Patil,54,Male,Nashik,Salary,Transfer,500,9/15/2025,216164,Vehicle,100000,Active,Middle-Age
+207,T10208,C1027,Neha Pawar,36,Female,Pune,Salary,Transfer,7500,5/17/2025,211387,Vehicle,50000,Active,Adult
+208,T10209,C1028,Sahil Jadhav,65,Female,Nagpur,Current,Deposit,40000,11/29/2025,202120,Not_Applicable,0,No Loan,Senior
+209,T10210,C1029,Amit Kulkarni,45,Male,Kolhapur,Savings,Deposit,50000,3/29/2025,24675,Vehicle,500000,Active,Adult
+210,T10211,C1030,Karan Verma,54,Female,Mumbai,Savings,Withdrawal,50000,10/18/2025,127649,Home,50000,Overdue,Middle-Age
+211,T10212,C1031,Vikas Pawar,32,Male,Nashik,Savings,Withdrawal,25000,3/15/2025,200198,Vehicle,50000,Active,Young Adult
+212,T10213,C1032,Pooja Verma,64,Male,Kolhapur,Current,Withdrawal,50000,2/10/2025,134279,Home,50000,Active,Senior
+213,T10214,C1033,Pooja Sharma,59,Male,Thane,Current,Deposit,40000,5/20/2025,208402,Vehicle,500000,Active,Senior
+214,T10215,C1034,Sahil Kulkarni,64,Male,Pune,Savings,Transfer,2500,2/7/2025,24505,Home,100000,Active,Senior
+215,T10216,C1035,Rohan Kadam,41,Male,Kolhapur,Savings,Deposit,500,6/7/2025,119584,Home,250000,Active,Adult
+216,T10217,C1036,Amit Shah,49,Male,Kolhapur,Savings,Deposit,1000,7/1/2025,148285,Not_Applicable,0,No Loan,Middle-Age
+217,T10218,C1037,Karan Kulkarni,39,Male,Nashik,Current,Deposit,50000,10/14/2025,240294,Personal,1000000,Active,Adult
+218,T10219,C1038,Sahil Shah,38,Male,Pune,Current,UPI,1500,2/2/2025,46832,Vehicle,250000,Active,Adult
+219,T10220,C1039,Isha Sharma,37,Female,Thane,Salary,UPI,25000,11/12/2025,54261,Vehicle,50000,Active,Adult
+220,T10221,C1040,Rahul Kulkarni,60,Male,Thane,Current,UPI,7500,8/9/2025,216772,Education,100000,Active,Senior
+221,T10222,C1041,Akash Jadhav,32,Male,Thane,Current,Transfer,50000,12/22/2025,168911,Vehicle,1000000,Closed,Young Adult
+222,T10223,C1042,Karan Kulkarni,46,Male,Aurangabad,Savings,Withdrawal,25000,10/7/2025,50166,Education,50000,Overdue,Middle-Age
+223,T10224,C1043,Nikhil Kadam,49,Male,Nagpur,Salary,Deposit,10000,12/11/2025,133889,Personal,250000,Active,Middle-Age
+224,T10225,C1044,Rohan Kadam,45,Female,Kolhapur,Current,UPI,25000,7/25/2025,143081,Education,500000,Active,Adult
+225,T10226,C1045,Meera Kadam,27,Female,Mumbai,Salary,Transfer,1500,11/28/2025,163609,Not_Applicable,0,No Loan,Young Adult
+226,T10227,C1046,Sahil Deshmukh,27,Female,Kolhapur,Savings,Transfer,2500,9/19/2025,198783,Education,1000000,Active,Young Adult
+227,T10228,C1047,Pooja Jadhav,46,Male,Thane,Salary,Withdrawal,7500,1/13/2025,129555,Not_Applicable,0,No Loan,Middle-Age
+228,T10229,C1048,Anjali Kulkarni,28,Female,Mumbai,Current,Transfer,7500,8/22/2025,208591,Personal,1000000,Active,Young Adult
+229,T10230,C1049,Isha Sharma,67,Male,Navi Mumbai,Current,Deposit,5000,1/23/2025,215385,Not_Applicable,0,No Loan,Senior
+230,T10231,C1050,Rahul Deshmukh,64,Female,Mumbai,Salary,Withdrawal,20000,3/31/2025,147679,Personal,250000,Active,Senior
+231,T10232,C1051,Nikhil Joshi,61,Female,Kolhapur,Savings,UPI,10000,1/15/2025,196301,Education,100000,Active,Senior
+232,T10233,C1052,Kavita Kulkarni,66,Female,Nashik,Savings,Transfer,50000,2/2/2025,154348,Not_Applicable,0,No Loan,Senior
+233,T10234,C1053,Sneha Deshmukh,33,Male,Thane,Savings,Transfer,40000,9/8/2025,141337,Home,1000000,Active,Young Adult
+234,T10235,C1054,Sahil Verma,43,Male,Mumbai,Current,Withdrawal,40000,12/28/2025,212875,Home,1000000,Active,Adult
+235,T10236,C1055,Rohan Deshmukh,36,Male,Mumbai,Savings,Withdrawal,7500,12/22/2025,40056,Education,500000,Active,Adult
+236,T10237,C1056,Rohan Verma,48,Female,Kolhapur,Current,Withdrawal,20000,3/27/2025,131356,Home,100000,Active,Middle-Age
+237,T10238,C1057,Nikhil Verma,43,Female,Nashik,Current,Withdrawal,2500,7/16/2025,150215,Education,500000,Active,Adult
+238,T10239,C1058,Isha Kulkarni,52,Female,Navi Mumbai,Savings,Deposit,2500,5/30/2025,11570,Home,100000,Active,Middle-Age
+239,T10240,C1059,Sneha Jadhav,56,Female,Navi Mumbai,Salary,Deposit,5000,10/6/2025,218818,Home,1000000,Closed,Middle-Age
+240,T10241,C1060,Priya Kadam,55,Female,Navi Mumbai,Current,Deposit,50000,12/1/2025,199960,Personal,250000,Closed,Middle-Age
+241,T10242,C1061,Priya Jadhav,43,Female,Aurangabad,Current,Deposit,2500,4/18/2025,215520,Education,250000,Closed,Adult
+242,T10243,C1062,Kavita Shah,34,Female,Pune,Savings,Transfer,20000,5/24/2025,159462,Education,100000,Active,Adult
+243,T10244,C1063,Anjali More,53,Female,Aurangabad,Savings,UPI,500,5/22/2025,230291,Personal,100000,Active,Middle-Age
+244,T10245,C1064,Karan Joshi,52,Female,Kolhapur,Salary,Transfer,40000,8/1/2025,101349,Vehicle,50000,Active,Middle-Age
+245,T10246,C1065,Amit Kulkarni,65,Male,Aurangabad,Current,UPI,7500,10/25/2025,3648,Not_Applicable,0,No Loan,Senior
+246,T10247,C1066,Nikhil Gupta,25,Male,Thane,Savings,UPI,2500,9/11/2025,73395,Home,250000,Active,Young Adult
+247,T10248,C1067,Rohan Verma,42,Female,Navi Mumbai,Savings,Deposit,40000,8/24/2025,7268,Not_Applicable,0,No Loan,Adult
+248,T10249,C1068,Sneha Jadhav,21,Male,Navi Mumbai,Savings,Withdrawal,40000,6/4/2025,44674,Home,50000,Closed,Young Adult
+249,T10250,C1069,Vikas Sharma,63,Female,Thane,Savings,UPI,40000,6/6/2025,193313,Personal,500000,Closed,Senior
+250,T10251,C1070,Neha Patil,51,Female,Nagpur,Savings,Withdrawal,20000,12/15/2025,119671,Not_Applicable,0,No Loan,Middle-Age
+251,T10252,C1071,Rahul Kadam,28,Male,Thane,Salary,Withdrawal,15000,2/6/2025,63017,Vehicle,50000,Closed,Young Adult
+252,T10253,C1072,Neha Sharma,44,Male,Thane,Savings,UPI,1500,11/25/2025,180507,Personal,50000,Active,Adult
+253,T10254,C1073,Rahul Verma,49,Male,Pune,Salary,Withdrawal,40000,3/19/2025,244144,Vehicle,1000000,Closed,Middle-Age
+254,T10255,C1074,Akash Sharma,29,Female,Mumbai,Salary,UPI,7500,8/8/2025,85445,Personal,100000,Active,Young Adult
+255,T10256,C1075,Amit Joshi,65,Female,Aurangabad,Salary,Transfer,2500,9/23/2025,162102,Education,100000,Closed,Senior
+256,T10257,C1076,Anjali Gupta,36,Male,Nashik,Current,Deposit,2500,9/13/2025,170269,Education,50000,Active,Adult
+257,T10258,C1077,Rahul Deshmukh,29,Male,Thane,Salary,UPI,7500,10/7/2025,182029,Personal,500000,Overdue,Young Adult
+258,T10259,C1078,Amit Patil,21,Male,Mumbai,Savings,Deposit,500,7/23/2025,135804,Home,1000000,Closed,Young Adult
+259,T10260,C1079,Kavita Kadam,26,Female,Kolhapur,Current,Deposit,5000,2/10/2025,137035,Personal,100000,Active,Young Adult
+260,T10261,C1080,Sahil Verma,40,Male,Mumbai,Salary,Withdrawal,500,5/6/2025,25600,Vehicle,50000,Active,Adult
+261,T10262,C1081,Priya More,28,Female,Pune,Salary,Withdrawal,50000,1/6/2025,45947,Vehicle,250000,Active,Young Adult
+262,T10263,C1082,Vikas Shah,29,Male,Thane,Salary,Deposit,500,6/21/2025,214578,Vehicle,250000,Active,Young Adult
+263,T10264,C1083,Vikas Kadam,52,Male,Mumbai,Salary,Transfer,500,9/13/2025,228276,Education,100000,Active,Middle-Age
+264,T10265,C1084,Vikas Sharma,35,Female,Mumbai,Savings,Deposit,2500,1/24/2025,126670,Home,500000,Overdue,Adult
+265,T10266,C1085,Sneha Patil,35,Male,Kolhapur,Savings,UPI,50000,6/13/2025,74108,Not_Applicable,0,No Loan,Adult
+266,T10267,C1086,Meera Sharma,32,Female,Nashik,Salary,Deposit,10000,2/5/2025,232897,Vehicle,250000,Closed,Young Adult
+267,T10268,C1087,Anjali Deshmukh,56,Male,Mumbai,Savings,Transfer,2500,5/30/2025,150798,Home,1000000,Active,Middle-Age
+268,T10269,C1088,Meera Verma,33,Female,Navi Mumbai,Savings,Deposit,10000,1/13/2025,64078,Education,250000,Active,Young Adult
+269,T10270,C1089,Rahul Deshmukh,63,Male,Nashik,Salary,Transfer,1000,4/16/2025,141887,Personal,500000,Active,Senior
+270,T10271,C1090,Priya Shah,26,Female,Aurangabad,Savings,UPI,50000,7/10/2025,123182,Not_Applicable,0,No Loan,Young Adult
+271,T10272,C1091,Neha Pawar,61,Male,Pune,Savings,Deposit,10000,12/6/2025,37264,Personal,250000,Active,Senior
+272,T10273,C1092,Karan Kulkarni,41,Male,Thane,Current,Withdrawal,1000,4/14/2025,38680,Education,50000,Active,Adult
+273,T10274,C1093,Sneha Jadhav,41,Male,Navi Mumbai,Savings,Transfer,2500,8/20/2025,83821,Vehicle,250000,Closed,Adult
+274,T10275,C1094,Amit Shah,66,Female,Aurangabad,Savings,Transfer,1500,2/16/2025,189425,Personal,250000,Active,Senior
+275,T10276,C1095,Priya Gupta,37,Female,Aurangabad,Savings,UPI,15000,10/12/2025,199104,Education,100000,Active,Adult
+276,T10277,C1096,Neha Shah,21,Female,Mumbai,Savings,Withdrawal,2500,7/25/2025,100580,Not_Applicable,0,No Loan,Young Adult
+277,T10278,C1097,Vikas Sharma,25,Female,Nashik,Salary,UPI,1500,2/17/2025,240260,Home,50000,Active,Young Adult
+278,T10279,C1098,Nikhil Patil,57,Male,Pune,Salary,UPI,15000,1/16/2025,103330,Vehicle,100000,Active,Middle-Age
+279,T10280,C1099,Sneha More,49,Female,Aurangabad,Savings,Withdrawal,40000,6/1/2025,133781,Vehicle,1000000,Active,Middle-Age
+280,T10281,C1100,Amit More,29,Male,Kolhapur,Savings,Withdrawal,40000,10/6/2025,211364,Not_Applicable,0,No Loan,Young Adult
+281,T10282,C1101,Sahil Kadam,51,Male,Thane,Current,Transfer,10000,5/19/2025,50137,Not_Applicable,0,No Loan,Middle-Age
+282,T10283,C1102,Karan Verma,22,Male,Nagpur,Savings,UPI,20000,7/3/2025,204023,Education,100000,Overdue,Young Adult
+283,T10284,C1103,Neha Joshi,38,Female,Nagpur,Savings,UPI,7500,3/30/2025,49163,Personal,1000000,Active,Adult
+284,T10285,C1104,Meera Verma,66,Male,Nashik,Salary,Withdrawal,25000,4/7/2025,222335,Vehicle,1000000,Active,Senior
+285,T10286,C1105,Isha Patil,24,Female,Mumbai,Salary,Withdrawal,500,9/27/2025,128301,Not_Applicable,0,No Loan,Young Adult
+286,T10287,C1106,Karan Verma,29,Male,Nagpur,Salary,Withdrawal,7500,1/31/2025,8744,Personal,1000000,Closed,Young Adult
+287,T10288,C1107,Rohan Sharma,25,Male,Thane,Salary,UPI,25000,2/21/2025,91227,Home,250000,Active,Young Adult
+288,T10289,C1108,Sneha Kadam,61,Male,Kolhapur,Salary,Transfer,1500,12/29/2025,150318,Education,250000,Active,Senior
+289,T10290,C1109,Sneha Kulkarni,67,Male,Aurangabad,Savings,Withdrawal,50000,1/1/2025,187027,Education,500000,Closed,Senior
+290,T10291,C1110,Priya Shah,60,Female,Thane,Salary,Deposit,15000,3/14/2025,89813,Not_Applicable,0,No Loan,Senior
+291,T10292,C1111,Pooja Deshmukh,31,Female,Thane,Salary,Transfer,15000,1/6/2025,72523,Personal,100000,Closed,Young Adult
+292,T10293,C1112,Meera More,67,Female,Mumbai,Savings,UPI,15000,8/3/2025,46604,Vehicle,500000,Closed,Senior
+293,T10294,C1113,Meera Pawar,27,Male,Kolhapur,Salary,Withdrawal,1500,8/20/2025,22322,Not_Applicable,0,No Loan,Young Adult
+294,T10295,C1114,Anjali Patil,37,Female,Thane,Savings,Transfer,1500,7/12/2025,45180,Not_Applicable,0,No Loan,Adult
+295,T10296,C1115,Amit Deshmukh,66,Female,Navi Mumbai,Current,Withdrawal,25000,8/11/2025,44183,Not_Applicable,0,No Loan,Senior
+296,T10297,C1116,Neha Deshmukh,33,Male,Nagpur,Salary,Transfer,40000,5/25/2025,80961,Personal,50000,Active,Young Adult
+297,T10298,C1117,Isha Shah,44,Female,Nashik,Current,Deposit,5000,12/5/2025,166863,Education,500000,Active,Adult
+298,T10299,C1118,Rahul Joshi,61,Male,Pune,Savings,UPI,1000,6/7/2025,208750,Vehicle,500000,Active,Senior
+299,T10300,C1119,Vikas Sharma,32,Male,Kolhapur,Current,Transfer,1500,8/17/2025,14696,Home,500000,Active,Young Adult
+300,T10301,C1120,Pooja More,30,Female,Nashik,Savings,Transfer,20000,7/31/2025,201300,Education,100000,Active,Young Adult
+301,T10302,C1121,Sahil Pawar,55,Male,Kolhapur,Salary,Withdrawal,15000,6/3/2025,23697,Vehicle,50000,Active,Middle-Age
+302,T10303,C1122,Rohan Sharma,32,Female,Navi Mumbai,Savings,Withdrawal,1500,1/22/2025,113985,Not_Applicable,0,No Loan,Young Adult
+303,T10304,C1123,Kavita Joshi,59,Male,Pune,Current,Deposit,1000,7/18/2025,148847,Vehicle,1000000,Active,Senior
+304,T10305,C1124,Vikas Pawar,21,Male,Navi Mumbai,Savings,UPI,1500,3/17/2025,151529,Education,1000000,Closed,Young Adult
+305,T10306,C1125,Neha Sharma,39,Male,Mumbai,Current,Transfer,10000,12/2/2025,130293,Education,1000000,Active,Adult
+306,T10307,C1126,Sneha More,30,Male,Kolhapur,Savings,UPI,7500,12/20/2025,65279,Not_Applicable,0,No Loan,Young Adult
+307,T10308,C1127,Isha More,22,Male,Thane,Current,Transfer,5000,9/9/2025,227981,Not_Applicable,0,No Loan,Young Adult
+308,T10309,C1128,Pooja Shah,68,Male,Aurangabad,Current,Transfer,50000,8/2/2025,161591,Not_Applicable,0,No Loan,Senior
+309,T10310,C1129,Akash Jadhav,47,Male,Nagpur,Salary,Transfer,500,9/21/2025,210484,Personal,50000,Active,Middle-Age
+310,T10311,C1130,Sahil Shah,32,Female,Nashik,Savings,Deposit,2500,1/17/2025,122655,Not_Applicable,0,No Loan,Young Adult
+311,T10312,C1131,Meera Kadam,38,Male,Nagpur,Current,UPI,40000,3/5/2025,181565,Not_Applicable,0,No Loan,Adult
+312,T10313,C1132,Pooja Deshmukh,59,Male,Navi Mumbai,Savings,UPI,25000,10/10/2025,94687,Home,100000,Closed,Senior
+313,T10314,C1133,Vikas Kadam,39,Female,Mumbai,Current,Deposit,1500,10/20/2025,207427,Personal,100000,Active,Adult
+314,T10315,C1134,Akash More,53,Female,Kolhapur,Salary,Deposit,15000,3/9/2025,172704,Personal,1000000,Closed,Middle-Age
+315,T10316,C1135,Pooja More,66,Male,Aurangabad,Current,UPI,7500,8/24/2025,69059,Personal,500000,Active,Senior
+316,T10317,C1136,Sahil Verma,21,Male,Mumbai,Salary,Transfer,5000,12/17/2025,31338,Vehicle,50000,Active,Young Adult
+317,T10318,C1137,Vikas Gupta,38,Male,Thane,Salary,Transfer,2500,3/18/2025,138605,Personal,50000,Closed,Adult
+318,T10319,C1138,Sahil Gupta,64,Female,Thane,Salary,Deposit,40000,9/12/2025,80490,Home,500000,Active,Senior
+319,T10320,C1139,Priya Verma,42,Female,Nagpur,Salary,UPI,40000,7/3/2025,135989,Home,100000,Closed,Adult
+320,T10321,C1140,Sneha More,51,Female,Mumbai,Salary,Transfer,50000,10/14/2025,202994,Personal,250000,Closed,Middle-Age
+321,T10322,C1141,Pooja Deshmukh,68,Male,Nagpur,Current,Transfer,7500,5/14/2025,156503,Home,500000,Closed,Senior
+322,T10323,C1142,Isha Patil,51,Female,Mumbai,Salary,Deposit,40000,7/15/2025,141893,Home,500000,Active,Middle-Age
+323,T10324,C1143,Rohan Shah,42,Male,Nagpur,Salary,UPI,1500,6/11/2025,229071,Personal,50000,Active,Adult
+324,T10325,C1144,Sneha Deshmukh,21,Male,Nashik,Current,Withdrawal,1500,10/23/2025,203404,Personal,500000,Closed,Young Adult
+325,T10326,C1145,Amit Shah,61,Male,Kolhapur,Current,UPI,15000,7/16/2025,4223,Not_Applicable,0,No Loan,Senior
+326,T10327,C1146,Akash Kadam,21,Male,Thane,Salary,Withdrawal,500,12/13/2025,4081,Personal,100000,Closed,Young Adult
+327,T10328,C1147,Meera More,27,Male,Pune,Salary,Transfer,1500,2/3/2025,218965,Not_Applicable,0,No Loan,Young Adult
+328,T10329,C1148,Anjali More,67,Male,Navi Mumbai,Current,Withdrawal,7500,9/8/2025,97175,Personal,100000,Overdue,Senior
+329,T10330,C1149,Sahil Patil,35,Female,Nagpur,Savings,Deposit,25000,9/16/2025,47298,Not_Applicable,0,No Loan,Adult
+330,T10331,C1150,Meera Kadam,45,Male,Nashik,Salary,Deposit,25000,1/25/2025,176531,Not_Applicable,0,No Loan,Adult
+331,T10332,C1151,Rahul Patil,47,Male,Mumbai,Current,Deposit,20000,5/10/2025,127360,Personal,100000,Closed,Middle-Age
+332,T10333,C1152,Rahul More,63,Female,Kolhapur,Salary,Transfer,25000,11/7/2025,186691,Personal,500000,Closed,Senior
+333,T10334,C1153,Neha Pawar,39,Female,Mumbai,Savings,UPI,2500,11/8/2025,55363,Home,1000000,Overdue,Adult
+334,T10335,C1154,Meera Kadam,39,Female,Kolhapur,Savings,UPI,2500,12/19/2025,247612,Vehicle,250000,Active,Adult
+335,T10336,C1155,Rahul Gupta,28,Male,Mumbai,Savings,Deposit,20000,2/8/2025,192677,Not_Applicable,0,No Loan,Young Adult
+336,T10337,C1156,Vikas Gupta,50,Male,Nagpur,Current,UPI,500,2/21/2025,216169,Personal,50000,Closed,Middle-Age
+337,T10338,C1157,Meera Gupta,48,Female,Thane,Savings,Deposit,500,3/12/2025,176894,Personal,250000,Active,Middle-Age
+338,T10339,C1158,Nikhil Verma,67,Female,Aurangabad,Current,Transfer,1500,2/28/2025,108061,Vehicle,500000,Active,Senior
+339,T10340,C1159,Sahil Kadam,47,Female,Navi Mumbai,Savings,Withdrawal,50000,1/31/2025,224341,Personal,50000,Active,Middle-Age
+340,T10341,C1160,Isha Verma,32,Male,Navi Mumbai,Current,Deposit,40000,3/8/2025,129636,Vehicle,50000,Closed,Young Adult
+341,T10342,C1161,Nikhil Patil,37,Male,Mumbai,Savings,Withdrawal,40000,6/23/2025,139078,Education,1000000,Active,Adult
+342,T10343,C1162,Pooja Jadhav,63,Male,Thane,Savings,Deposit,500,11/26/2025,247939,Personal,1000000,Closed,Senior
+343,T10344,C1163,Isha Shah,52,Male,Mumbai,Savings,Transfer,5000,1/26/2025,135888,Personal,1000000,Active,Middle-Age
+344,T10345,C1164,Sahil Joshi,50,Male,Mumbai,Salary,UPI,1000,9/13/2025,120196,Home,50000,Overdue,Middle-Age
+345,T10346,C1165,Rahul Sharma,47,Female,Kolhapur,Salary,Deposit,1000,11/6/2025,165284,Home,1000000,Active,Middle-Age
+346,T10347,C1166,Nikhil Deshmukh,24,Female,Thane,Current,Transfer,20000,11/14/2025,160273,Vehicle,250000,Closed,Young Adult
+347,T10348,C1167,Neha Sharma,21,Male,Nagpur,Current,Transfer,20000,9/25/2025,101013,Not_Applicable,0,No Loan,Young Adult
+348,T10349,C1168,Priya Shah,29,Male,Navi Mumbai,Savings,Transfer,25000,4/11/2025,52163,Not_Applicable,0,No Loan,Young Adult
+349,T10350,C1169,Sahil Joshi,33,Male,Navi Mumbai,Savings,UPI,500,11/21/2025,222536,Education,50000,Closed,Young Adult
+350,T10351,C1170,Nikhil Jadhav,52,Female,Pune,Salary,Deposit,20000,8/10/2025,222890,Education,500000,Overdue,Middle-Age
+351,T10352,C1171,Sneha Kadam,67,Female,Pune,Savings,UPI,40000,11/4/2025,161901,Home,1000000,Closed,Senior
+352,T10353,C1172,Kavita Verma,38,Male,Nagpur,Current,Transfer,15000,3/10/2025,39223,Vehicle,1000000,Closed,Adult
+353,T10354,C1173,Anjali Kadam,66,Female,Thane,Savings,Withdrawal,25000,5/29/2025,182991,Home,100000,Overdue,Senior
+354,T10355,C1174,Sneha Pawar,66,Female,Thane,Current,UPI,25000,10/20/2025,177891,Vehicle,1000000,Active,Senior
+355,T10356,C1175,Kavita Patil,22,Male,Mumbai,Savings,Deposit,40000,1/29/2025,55403,Home,100000,Overdue,Young Adult
+356,T10357,C1176,Vikas Shah,65,Male,Nashik,Savings,Deposit,7500,8/20/2025,29864,Education,1000000,Closed,Senior
+357,T10358,C1177,Sahil Joshi,65,Female,Aurangabad,Current,UPI,10000,12/17/2025,84960,Education,50000,Active,Senior
+358,T10359,C1178,Vikas Joshi,35,Male,Navi Mumbai,Salary,Withdrawal,50000,4/10/2025,80116,Vehicle,100000,Overdue,Adult
+359,T10360,C1179,Amit Shah,68,Female,Pune,Current,Deposit,10000,5/23/2025,148908,Home,100000,Active,Senior
+360,T10361,C1000,Vikas Patil,50,Female,Thane,Savings,Withdrawal,7500,11/2/2025,16331,Education,250000,Active,Middle-Age
+361,T10362,C1001,Meera Sharma,54,Female,Thane,Savings,Deposit,20000,3/23/2025,112033,Education,1000000,Active,Middle-Age
+362,T10363,C1002,Meera Joshi,63,Male,Nagpur,Current,Transfer,5000,4/22/2025,200304,Education,1000000,Active,Senior
+363,T10364,C1003,Rahul Sharma,49,Female,Thane,Salary,Withdrawal,500,12/16/2025,235170,Home,500000,Overdue,Middle-Age
+364,T10365,C1004,Neha Kulkarni,55,Male,Aurangabad,Savings,Transfer,20000,9/18/2025,119800,Vehicle,50000,Active,Middle-Age
+365,T10366,C1005,Akash Deshmukh,27,Female,Mumbai,Salary,Deposit,40000,2/3/2025,58255,Personal,500000,Closed,Young Adult
+366,T10367,C1006,Akash Pawar,62,Female,Kolhapur,Salary,Withdrawal,500,8/24/2025,190922,Home,50000,Active,Senior
+367,T10368,C1007,Priya Shah,56,Female,Aurangabad,Salary,Withdrawal,5000,7/28/2025,104720,Vehicle,500000,Active,Middle-Age
+368,T10369,C1008,Rahul Kulkarni,55,Female,Mumbai,Salary,Deposit,50000,10/27/2025,14931,Not_Applicable,0,No Loan,Middle-Age
+369,T10370,C1009,Meera Pawar,39,Male,Mumbai,Salary,Deposit,5000,8/13/2025,102985,Vehicle,50000,Active,Adult
+370,T10371,C1010,Pooja Shah,55,Male,Kolhapur,Salary,Withdrawal,5000,12/13/2025,235515,Home,50000,Active,Middle-Age
+371,T10372,C1011,Rohan Sharma,21,Male,Nashik,Salary,Deposit,5000,4/18/2025,199161,Home,100000,Active,Young Adult
+372,T10373,C1012,Rohan Shah,35,Male,Pune,Savings,Deposit,1500,12/10/2025,212626,Education,50000,Closed,Adult
+373,T10374,C1013,Nikhil Gupta,39,Female,Mumbai,Current,Deposit,2500,10/25/2025,130714,Home,250000,Active,Adult
+374,T10375,C1014,Pooja Sharma,60,Female,Aurangabad,Savings,Transfer,15000,8/19/2025,89073,Education,250000,Closed,Senior
+375,T10376,C1015,Rohan Verma,41,Male,Thane,Savings,Deposit,7500,5/7/2025,208956,Personal,500000,Active,Adult
+376,T10377,C1016,Meera Shah,51,Male,Thane,Current,Transfer,5000,9/7/2025,147617,Not_Applicable,0,No Loan,Middle-Age
+377,T10378,C1017,Sneha Gupta,38,Female,Mumbai,Salary,Withdrawal,5000,11/17/2025,23044,Not_Applicable,0,No Loan,Adult
+378,T10379,C1018,Rahul Pawar,58,Male,Nashik,Salary,Withdrawal,500,10/10/2025,71319,Education,1000000,Active,Senior
+379,T10380,C1019,Rohan Deshmukh,35,Male,Kolhapur,Savings,UPI,20000,9/19/2025,26738,Vehicle,250000,Active,Adult
+380,T10381,C1020,Pooja Verma,53,Female,Pune,Current,Withdrawal,1500,10/17/2025,151324,Personal,500000,Overdue,Middle-Age
+381,T10382,C1021,Priya Joshi,35,Female,Navi Mumbai,Current,Transfer,2500,1/22/2025,178265,Personal,1000000,Overdue,Adult
+382,T10383,C1022,Meera Kulkarni,50,Female,Navi Mumbai,Savings,Transfer,1000,12/27/2025,139674,Home,250000,Active,Middle-Age
+383,T10384,C1023,Sneha Kulkarni,44,Female,Kolhapur,Salary,Transfer,10000,4/25/2025,138363,Vehicle,250000,Closed,Adult
+384,T10385,C1024,Meera Jadhav,59,Female,Navi Mumbai,Salary,Withdrawal,15000,3/26/2025,63290,Not_Applicable,0,No Loan,Senior
+385,T10386,C1025,Vikas Joshi,32,Female,Pune,Current,Deposit,40000,4/28/2025,111688,Home,50000,Active,Young Adult
+386,T10387,C1026,Isha Jadhav,58,Female,Nagpur,Salary,UPI,500,5/5/2025,14310,Personal,1000000,Active,Senior
+387,T10388,C1027,Rohan Gupta,57,Female,Nashik,Savings,Withdrawal,5000,4/3/2025,138434,Vehicle,1000000,Overdue,Middle-Age
+388,T10389,C1028,Rahul Kadam,26,Female,Aurangabad,Current,UPI,15000,3/29/2025,60504,Vehicle,1000000,Active,Young Adult
+389,T10390,C1029,Sneha Verma,31,Male,Aurangabad,Current,Deposit,2500,7/13/2025,104046,Personal,50000,Active,Young Adult
+390,T10391,C1030,Kavita Shah,32,Male,Mumbai,Salary,Deposit,20000,9/15/2025,200232,Not_Applicable,0,No Loan,Young Adult
+391,T10392,C1031,Amit Jadhav,59,Female,Pune,Salary,UPI,20000,8/4/2025,100092,Not_Applicable,0,No Loan,Senior
+392,T10393,C1032,Kavita Joshi,45,Male,Navi Mumbai,Salary,Deposit,10000,3/10/2025,69720,Vehicle,100000,Overdue,Adult
+393,T10394,C1033,Amit More,37,Female,Kolhapur,Savings,Deposit,25000,9/25/2025,33888,Education,50000,Active,Adult
+394,T10395,C1034,Akash Kadam,47,Male,Thane,Savings,Withdrawal,10000,11/30/2025,156451,Home,250000,Closed,Middle-Age
+395,T10396,C1035,Kavita Verma,60,Male,Thane,Salary,UPI,2500,7/31/2025,147730,Education,500000,Active,Senior
+396,T10397,C1036,Isha More,57,Male,Aurangabad,Salary,UPI,50000,3/12/2025,227132,Not_Applicable,0,No Loan,Middle-Age
+397,T10398,C1037,Pooja Jadhav,27,Female,Pune,Salary,UPI,7500,10/9/2025,163963,Not_Applicable,0,No Loan,Young Adult
+398,T10399,C1038,Sneha Kulkarni,26,Female,Nashik,Current,UPI,1000,2/2/2025,71967,Personal,250000,Active,Young Adult
+399,T10400,C1039,Priya Kadam,46,Male,Kolhapur,Salary,Deposit,1500,11/24/2025,132595,Vehicle,50000,Active,Middle-Age
+400,T10401,C1040,Anjali Joshi,59,Female,Nashik,Salary,Withdrawal,40000,1/19/2025,97303,Personal,50000,Overdue,Senior
+401,T10402,C1041,Amit More,43,Male,Kolhapur,Current,Withdrawal,20000,1/8/2025,196180,Not_Applicable,0,No Loan,Adult
+402,T10403,C1042,Amit Pawar,67,Male,Aurangabad,Current,Transfer,2500,11/7/2025,53993,Vehicle,500000,Active,Senior
+403,T10404,C1043,Vikas Shah,53,Female,Kolhapur,Salary,Deposit,20000,5/31/2025,92120,Not_Applicable,0,No Loan,Middle-Age
+404,T10405,C1044,Vikas Pawar,65,Male,Aurangabad,Current,UPI,2500,6/23/2025,206318,Vehicle,500000,Closed,Senior
+405,T10406,C1045,Rahul Jadhav,37,Female,Mumbai,Current,Withdrawal,40000,12/26/2025,63274,Home,500000,Overdue,Adult
+406,T10407,C1046,Rahul Kadam,36,Male,Aurangabad,Savings,UPI,40000,6/25/2025,22930,Education,100000,Active,Adult
+407,T10408,C1047,Meera Joshi,32,Female,Aurangabad,Current,Withdrawal,2500,5/4/2025,231784,Home,100000,Active,Young Adult
+408,T10409,C1048,Pooja Verma,30,Female,Thane,Savings,Deposit,40000,12/6/2025,132149,Education,50000,Closed,Young Adult
+409,T10410,C1049,Priya Jadhav,60,Male,Thane,Current,Transfer,15000,4/4/2025,203346,Education,250000,Active,Senior
+410,T10411,C1050,Rohan Patil,51,Female,Kolhapur,Salary,Transfer,10000,12/18/2025,206398,Personal,500000,Overdue,Middle-Age
+411,T10412,C1051,Nikhil Deshmukh,21,Female,Nashik,Current,Deposit,7500,7/5/2025,163636,Home,100000,Active,Young Adult
+412,T10413,C1052,Pooja More,60,Male,Navi Mumbai,Current,Withdrawal,15000,8/6/2025,58189,Vehicle,250000,Active,Senior
+413,T10414,C1053,Sahil More,32,Female,Navi Mumbai,Salary,Withdrawal,1000,5/19/2025,213786,Personal,1000000,Active,Young Adult
+414,T10415,C1054,Sahil Joshi,68,Female,Pune,Current,Deposit,1500,8/4/2025,133966,Personal,1000000,Active,Senior
+415,T10416,C1055,Karan Jadhav,37,Female,Aurangabad,Current,Deposit,50000,3/25/2025,18738,Personal,250000,Active,Adult
+416,T10417,C1056,Neha Jadhav,37,Male,Thane,Current,Transfer,7500,1/11/2025,110940,Not_Applicable,0,No Loan,Adult
+417,T10418,C1057,Meera Gupta,57,Female,Nagpur,Current,Transfer,7500,12/11/2025,136809,Vehicle,500000,Closed,Middle-Age
+418,T10419,C1058,Sahil Verma,50,Female,Aurangabad,Savings,Transfer,10000,11/20/2025,163513,Education,500000,Closed,Middle-Age
+419,T10420,C1059,Amit Sharma,42,Female,Pune,Current,Transfer,40000,5/30/2025,189235,Home,1000000,Active,Adult
+420,T10421,C1060,Vikas Jadhav,68,Male,Thane,Current,Withdrawal,1500,1/12/2025,35778,Personal,250000,Overdue,Senior
+421,T10422,C1061,Amit Joshi,46,Female,Pune,Savings,Deposit,15000,10/8/2025,17110,Not_Applicable,0,No Loan,Middle-Age
+422,T10423,C1062,Sahil Pawar,27,Male,Mumbai,Salary,Withdrawal,1000,12/2/2025,247210,Vehicle,250000,Active,Young Adult
+423,T10424,C1063,Anjali Jadhav,29,Female,Pune,Savings,Deposit,40000,7/2/2025,228540,Home,500000,Active,Young Adult
+424,T10425,C1064,Vikas Pawar,29,Female,Navi Mumbai,Salary,UPI,40000,11/22/2025,232977,Education,500000,Active,Young Adult
+425,T10426,C1065,Anjali Deshmukh,55,Female,Navi Mumbai,Savings,UPI,5000,7/7/2025,111056,Home,100000,Active,Middle-Age
+426,T10427,C1066,Rahul Pawar,43,Male,Pune,Current,Deposit,50000,9/9/2025,201042,Vehicle,250000,Active,Adult
+427,T10428,C1067,Kavita More,21,Male,Nagpur,Savings,UPI,20000,8/12/2025,106481,Personal,100000,Closed,Young Adult
+428,T10429,C1068,Sahil Kulkarni,37,Female,Nagpur,Current,Withdrawal,20000,11/10/2025,214700,Home,250000,Active,Adult
+429,T10430,C1069,Vikas Kulkarni,25,Female,Nagpur,Savings,Transfer,1000,11/23/2025,122365,Education,500000,Active,Young Adult
+430,T10431,C1070,Isha Joshi,22,Female,Thane,Savings,Deposit,1500,2/22/2025,76954,Home,100000,Closed,Young Adult
+431,T10432,C1071,Rahul Joshi,30,Female,Mumbai,Current,Withdrawal,7500,8/4/2025,84677,Vehicle,250000,Active,Young Adult
+432,T10433,C1072,Priya Deshmukh,30,Female,Mumbai,Current,UPI,1000,10/6/2025,126246,Personal,100000,Closed,Young Adult
+433,T10434,C1073,Vikas Kulkarni,28,Female,Nashik,Current,UPI,2500,1/18/2025,55213,Vehicle,50000,Active,Young Adult
+434,T10435,C1074,Akash Jadhav,64,Male,Kolhapur,Current,Withdrawal,40000,1/22/2025,198225,Education,1000000,Active,Senior
+435,T10436,C1075,Isha Gupta,33,Male,Aurangabad,Savings,Withdrawal,1000,5/1/2025,168913,Vehicle,250000,Active,Young Adult
+436,T10437,C1076,Vikas Verma,46,Female,Mumbai,Savings,Deposit,25000,12/20/2025,127589,Education,100000,Active,Middle-Age
+437,T10438,C1077,Amit Joshi,52,Female,Pune,Salary,Transfer,40000,1/31/2025,18669,Home,100000,Closed,Middle-Age
+438,T10439,C1078,Neha Shah,35,Male,Navi Mumbai,Salary,Transfer,15000,4/9/2025,8597,Vehicle,250000,Closed,Adult
+439,T10440,C1079,Vikas Patil,66,Male,Navi Mumbai,Salary,Transfer,20000,12/23/2025,131474,Personal,1000000,Active,Senior
+440,T10441,C1080,Meera Deshmukh,38,Female,Navi Mumbai,Savings,Withdrawal,15000,6/1/2025,217805,Home,1000000,Active,Adult
+441,T10442,C1081,Rahul Gupta,67,Female,Kolhapur,Savings,Transfer,25000,5/3/2025,87068,Not_Applicable,0,No Loan,Senior
+442,T10443,C1082,Sahil Joshi,56,Female,Navi Mumbai,Salary,Transfer,7500,7/29/2025,171009,Home,50000,Active,Middle-Age
+443,T10444,C1083,Amit Patil,32,Female,Pune,Savings,Deposit,15000,4/9/2025,28887,Not_Applicable,0,No Loan,Young Adult
+444,T10445,C1084,Sahil Gupta,54,Male,Navi Mumbai,Savings,Transfer,2500,11/7/2025,191178,Not_Applicable,0,No Loan,Middle-Age
+445,T10446,C1085,Rahul Joshi,26,Male,Navi Mumbai,Salary,Deposit,7500,10/13/2025,197898,Vehicle,250000,Closed,Young Adult
+446,T10447,C1086,Priya Verma,54,Female,Aurangabad,Salary,Deposit,5000,2/9/2025,59596,Education,50000,Active,Middle-Age
+447,T10448,C1087,Pooja Pawar,33,Female,Kolhapur,Salary,Withdrawal,25000,11/17/2025,49897,Education,1000000,Active,Young Adult
+448,T10449,C1088,Neha Gupta,64,Male,Thane,Salary,UPI,1000,3/27/2025,210739,Personal,1000000,Active,Senior
+449,T10450,C1089,Karan Gupta,55,Male,Pune,Current,Transfer,20000,6/16/2025,224473,Home,500000,Closed,Middle-Age
+450,T10451,C1090,Kavita Kadam,59,Female,Thane,Salary,Withdrawal,10000,10/9/2025,245783,Home,250000,Overdue,Senior
+451,T10452,C1091,Nikhil Kulkarni,67,Female,Nashik,Current,Deposit,20000,3/11/2025,236393,Home,50000,Active,Senior
+452,T10453,C1092,Pooja Joshi,22,Male,Thane,Salary,Withdrawal,1000,1/20/2025,123683,Home,100000,Active,Young Adult
+453,T10454,C1093,Meera Verma,35,Male,Nagpur,Current,Deposit,25000,7/24/2025,152176,Personal,50000,Closed,Adult
+454,T10455,C1094,Isha Shah,65,Female,Navi Mumbai,Salary,Transfer,500,10/23/2025,103020,Not_Applicable,0,No Loan,Senior
+455,T10456,C1095,Priya Deshmukh,48,Male,Thane,Savings,Withdrawal,50000,12/1/2025,225685,Education,50000,Active,Middle-Age
+456,T10457,C1096,Sahil Patil,54,Female,Aurangabad,Current,Withdrawal,7500,9/15/2025,185915,Personal,100000,Active,Middle-Age
+457,T10458,C1097,Sahil Jadhav,35,Male,Mumbai,Current,UPI,1500,3/9/2025,91124,Not_Applicable,0,No Loan,Adult
+458,T10459,C1098,Isha Verma,56,Male,Nashik,Current,Deposit,10000,9/14/2025,116899,Personal,100000,Active,Middle-Age
+459,T10460,C1099,Akash Jadhav,62,Female,Kolhapur,Salary,Withdrawal,2500,2/6/2025,72797,Vehicle,250000,Closed,Senior
+460,T10461,C1100,Amit Sharma,48,Male,Kolhapur,Current,Withdrawal,7500,6/26/2025,158681,Not_Applicable,0,No Loan,Middle-Age
+461,T10462,C1101,Anjali Shah,60,Male,Thane,Salary,Withdrawal,15000,1/23/2025,245276,Personal,100000,Closed,Senior
+462,T10463,C1102,Rohan Kadam,28,Female,Mumbai,Savings,Withdrawal,5000,1/8/2025,92986,Not_Applicable,0,No Loan,Young Adult
+463,T10464,C1103,Anjali Jadhav,22,Male,Navi Mumbai,Savings,Withdrawal,2500,10/7/2025,140171,Home,1000000,Active,Young Adult
+464,T10465,C1104,Rohan Kadam,45,Female,Nashik,Current,Withdrawal,500,5/26/2025,55611,Education,250000,Active,Adult
+465,T10466,C1105,Rahul Sharma,63,Male,Kolhapur,Salary,Transfer,1000,1/10/2025,79675,Vehicle,100000,Overdue,Senior
+466,T10467,C1106,Neha Deshmukh,59,Female,Navi Mumbai,Savings,Withdrawal,20000,8/23/2025,149980,Not_Applicable,0,No Loan,Senior
+467,T10468,C1107,Priya Joshi,42,Male,Aurangabad,Current,Withdrawal,500,6/27/2025,182388,Home,250000,Active,Adult
+468,T10469,C1108,Pooja Pawar,24,Male,Aurangabad,Current,Deposit,20000,5/24/2025,62135,Personal,250000,Closed,Young Adult
+469,T10470,C1109,Rohan Sharma,54,Female,Kolhapur,Current,Withdrawal,25000,3/20/2025,114795,Home,1000000,Active,Middle-Age
+470,T10471,C1110,Rohan Joshi,58,Female,Pune,Savings,Transfer,50000,12/28/2025,238573,Education,100000,Active,Senior
+471,T10472,C1111,Rohan Gupta,41,Female,Pune,Salary,Deposit,1500,6/12/2025,223075,Personal,50000,Closed,Adult
+472,T10473,C1112,Kavita Kulkarni,49,Male,Aurangabad,Savings,Withdrawal,1000,3/9/2025,51430,Not_Applicable,0,No Loan,Middle-Age
+473,T10474,C1113,Vikas Verma,59,Female,Nagpur,Savings,Deposit,7500,2/10/2025,183392,Vehicle,100000,Active,Senior
+474,T10475,C1114,Isha Kadam,32,Male,Thane,Current,UPI,1500,3/25/2025,53661,Personal,50000,Active,Young Adult
+475,T10476,C1115,Rahul More,35,Female,Kolhapur,Savings,Deposit,1500,8/13/2025,230312,Education,500000,Closed,Adult
+476,T10477,C1116,Nikhil Joshi,46,Female,Kolhapur,Salary,UPI,50000,6/10/2025,106324,Education,1000000,Active,Middle-Age
+477,T10478,C1117,Priya Pawar,49,Male,Mumbai,Savings,Withdrawal,20000,10/3/2025,106707,Not_Applicable,0,No Loan,Middle-Age
+478,T10479,C1118,Sahil Pawar,33,Male,Nashik,Current,UPI,5000,5/27/2025,123939,Personal,500000,Active,Young Adult
+479,T10480,C1119,Priya Kadam,50,Male,Pune,Savings,Deposit,1500,10/27/2025,248849,Education,100000,Active,Middle-Age
+480,T10481,C1120,Karan Jadhav,32,Male,Nashik,Salary,Withdrawal,15000,2/16/2025,68557,Home,100000,Closed,Young Adult
+481,T10482,C1121,Neha Sharma,66,Male,Mumbai,Salary,Transfer,1000,9/26/2025,188408,Vehicle,1000000,Active,Senior
+482,T10483,C1122,Sneha Kulkarni,23,Female,Kolhapur,Current,Withdrawal,1500,3/16/2025,49888,Not_Applicable,0,No Loan,Young Adult
+483,T10484,C1123,Kavita More,67,Male,Aurangabad,Current,Withdrawal,1000,3/9/2025,56176,Not_Applicable,0,No Loan,Senior
+484,T10485,C1124,Vikas Patil,52,Male,Navi Mumbai,Salary,Deposit,25000,9/10/2025,65358,Personal,1000000,Closed,Middle-Age
+485,T10486,C1125,Nikhil Kulkarni,26,Female,Navi Mumbai,Savings,Transfer,25000,11/18/2025,149158,Personal,50000,Active,Young Adult
+486,T10487,C1126,Priya Gupta,23,Female,Thane,Savings,Transfer,7500,2/14/2025,15853,Not_Applicable,0,No Loan,Young Adult
+487,T10488,C1127,Kavita Shah,64,Male,Pune,Salary,Withdrawal,15000,10/24/2025,97421,Not_Applicable,0,No Loan,Senior
+488,T10489,C1128,Amit More,44,Male,Thane,Savings,UPI,20000,2/3/2025,79764,Vehicle,100000,Active,Adult
+489,T10490,C1129,Vikas Deshmukh,54,Female,Kolhapur,Salary,Withdrawal,25000,1/30/2025,31652,Education,1000000,Overdue,Middle-Age
+490,T10491,C1130,Isha Kadam,48,Male,Aurangabad,Current,Transfer,1500,11/11/2025,150491,Vehicle,1000000,Closed,Middle-Age
+491,T10492,C1131,Isha Jadhav,60,Female,Pune,Salary,Transfer,2500,1/1/2025,33987,Not_Applicable,0,No Loan,Senior
+492,T10493,C1132,Nikhil Gupta,68,Female,Mumbai,Salary,UPI,10000,1/24/2025,90501,Home,1000000,Closed,Senior
+493,T10494,C1133,Akash Patil,65,Male,Nagpur,Current,Deposit,5000,6/3/2025,135825,Education,250000,Closed,Senior
+494,T10495,C1134,Neha Gupta,42,Male,Thane,Salary,Deposit,1500,4/10/2025,89642,Home,500000,Overdue,Adult
+495,T10496,C1135,Priya Gupta,51,Female,Pune,Salary,UPI,20000,6/21/2025,124233,Vehicle,50000,Closed,Middle-Age
+496,T10497,C1136,Anjali Verma,56,Female,Thane,Savings,Transfer,7500,2/3/2025,42139,Home,50000,Active,Middle-Age
+497,T10498,C1137,Sahil Gupta,57,Male,Pune,Savings,Deposit,5000,12/28/2025,227872,Home,50000,Active,Middle-Age
+498,T10499,C1138,Amit Jadhav,44,Male,Nagpur,Current,Withdrawal,20000,6/4/2025,48878,Not_Applicable,0,No Loan,Adult
+499,T10500,C1139,Meera Patil,26,Male,Nagpur,Salary,Deposit,15000,9/14/2025,43390,Personal,250000,Overdue,Young Adult
